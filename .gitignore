@@ -1,0 +1,9 @@
+# Compiled binary
+mini_unionfs
+
+# Object files
+*.o
+
+# Build artifacts
+*.a
+*.so
